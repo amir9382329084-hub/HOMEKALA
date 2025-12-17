@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>همه گوشی‌ها | HOMEKALA</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h1>HOMEKALA</h1>
+    <nav>
+        <a href="index.html">خانه</a>
+        <a href="phones.html">همه گوشی‌ها</a>
+        <a href="about.html">درباره ما</a>
+        <a href="register.html">ثبت نام</a>
+        <a href="contact.html">ارتباط با ما</a>
+    </nav>
+
+    <div class="actions">
+        <button id="darkBtn">🌙</button>
+        <div class="cart-icon" onclick="toggleCart()">🛒 <span id="cartCount">0</span></div>
+    </div>
+</header>
+
+<section class="page-box">
+    <h2>📱 لیست تمام گوشی‌های معروف دنیا</h2>
+
+    <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="جستجوی مدل گوشی..."
+        onkeyup="searchPhones()"
+    >
+
+    <div class="phone-list" id="phoneList">
+
+        <div class="phone-item">iPhone 15 Pro Max — 95,000,000 تومان</div>
+        <div class="phone-item">iPhone 14 Pro — 75,000,000 تومان</div>
+        <div class="phone-item">Samsung Galaxy S24 Ultra — 88,000,000 تومان</div>
+        <div class="phone-item">Samsung Galaxy S23 — 60,000,000 تومان</div>
+        <div class="phone-item">Xiaomi 14 Ultra — 70,000,000 تومان</div>
+        <div class="phone-item">Xiaomi 13 Pro — 55,000,000 تومان</div>
+        <div class="phone-item">Google Pixel 8 Pro — 65,000,000 تومان</div>
+        <div class="phone-item">OnePlus 12 — 58,000,000 تومان</div>
+        <div class="phone-item">Huawei P60 Pro — 62,000,000 تومان</div>
+
+    </div>
+</section>
+
+<div class="cart" id="cart">
+    <h3>سبد خرید</h3>
+    <ul id="cartItems"></ul>
+    <button onclick="toggleCart()">بستن</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+<div class="brand-filter">
+    <button onclick="filterBrand('all')">همه</button>
+    <button onclick="filterBrand('apple')">Apple</button>
+    <button onclick="filterBrand('samsung')">Samsung</button>
+    <button onclick="filterBrand('xiaomi')">Xiaomi</button>
+    <button onclick="filterBrand('google')">Google</button>
+    <button onclick="filterBrand('oneplus')">OnePlus</button>
+</div>

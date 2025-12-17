@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>HOMEKALA | فروش موبایل</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<footer class="footer-nav">
+    <a href="index.html">خانه</a>
+    <a href="phones.html">همه گوشی‌ها</a>
+    <a href="about.html">درباره ما</a>
+    <a href="register.html">ثبت نام</a>
+    <a href="contact.html">ارتباط با ما</a>
+</footer>
+
+<body>
+
+<header class="navbar center-header">
+    <div class="actions left">
+        <button id="darkBtn">🌙</button>
+    </div>
+
+    <h1 class="logo">HOMEKALA</h1>
+
+    <div class="actions right">
+        <div class="cart-icon" onclick="toggleCart()">🛒 <span id="cartCount">0</span></div>
+    </div>
+</header>
+
+
+<section class="slider">
+    <h2>پرچم‌داران روز دنیا</h2>
+</section>
+
+<section class="filter">
+    <h3>فیلتر قیمت</h3>
+    <select id="priceFilter" onchange="filterProducts()">
+        <option value="all">همه</option>
+        <option value="70000000">زیر 70 میلیون</option>
+        <option value="90000000">زیر 90 میلیون</option>
+    </select>
+</section>
+
+<section class="products" id="products">
+
+    <div class="product" data-price="95000000">
+        <h3>iPhone 15 Pro Max</h3>
+        <p>95,000,000 تومان</p>
+        <button onclick="addToCart('iPhone 15 Pro Max',95000000)">افزودن به سبد</button>
+    </div>
+
+    <div class="product" data-price="88000000">
+        <h3>Galaxy S24 Ultra</h3>
+        <p>88,000,000 تومان</p>
+        <button onclick="addToCart('Galaxy S24 Ultra',88000000)">افزودن به سبد</button>
+    </div>
+
+    <div class="product" data-price="70000000">
+        <h3>Xiaomi 14 Ultra</h3>
+        <p>70,000,000 تومان</p>
+        <button onclick="addToCart('Xiaomi 14 Ultra',70000000)">افزودن به سبد</button>
+    </div>
+
+</section>
+
+<div class="cart" id="cart">
+    <h3>سبد خرید</h3>
+    <ul id="cartItems"></ul>
+    <button onclick="toggleCart()">بستن</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+<a href="phones.html">همه گوشی‌ها</a>
+<div class="phone-list" id="phoneList">
+
+    <div class="phone-item" data-brand="apple">
+        iPhone 15 Pro Max — 95,000,000 تومان
+    </div>
+
+    <div class="phone-item" data-brand="apple">
+        iPhone 14 Pro — 75,000,000 تومان
+    </div>
+
+    <div class="phone-item" data-brand="samsung">
+        Samsung Galaxy S24 Ultra — 88,000,000 تومان
+    </div>
+
+    <div class="phone-item" data-brand="samsung">
+        Samsung Galaxy S23 — 60,000,000 تومان
+    </div>
+
+    <div class="phone-item" data-brand="xiaomi">
+        Xiaomi 14 Ultra — 70,000,000 تومان
+    </div>
+
+    <div class="phone-item" data-brand="xiaomi">
+        Xiaomi 13 Pro — 55,000,000 تومان
+    </div>
+
+    <div class="phone-item" data-brand="google">
+        Google Pixel 8 Pro — 65,000,000 تومان
+    </div>
+
+    <div class="phone-item" data-brand="oneplus">
+        OnePlus 12 — 58,000,000 تومان
+    </div>
+
+</div>
